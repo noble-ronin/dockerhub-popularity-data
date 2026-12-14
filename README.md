@@ -10,7 +10,7 @@ used. It mostly doesn't, and the gap is measured below, not asserted.
 Companion piece (the narrative version — three million pulls, 40 stars, and why the "official"
 Docker images turned out to have the *worse* ratio, not the better one):
 [dev.to/ronin13 — I Tried to Rank MCP Docker Images by Stars. The Numbers Made No
-Sense.](https://dev.to/ronin13/i-tried-to-rank-mcp-docker-images-by-stars-the-numbers-made-no-sense)
+Sense.](https://dev.to/ronin13/i-tried-to-rank-mcp-docker-images-by-stars-the-numbers-made-no-sense-38hj)
 
 ## Endpoints (public, keyless, no token)
 
